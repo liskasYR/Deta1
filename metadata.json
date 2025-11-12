@@ -1,0 +1,7 @@
+{
+  "name": "Deta AI - Advanced Conversational AI",
+  "description": "A futuristic, friendly AI assistant named Deta. It supports multi-model interaction, image generation, web search, and image analysis, all within a sleek, responsive interface with dark/light theme support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
